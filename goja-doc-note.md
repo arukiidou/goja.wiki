@@ -8,9 +8,9 @@
 | Feature                              | Implemented? (Yes/No) | issue  |
 |--------------------------------------|-----------------------|--------|
 | Arrows and Lexical This              |                       | |
-| Classes                              | Yes ([0b5d210](https://github.com/dop251/goja/commit/0b5d2105245750c4ba3305bf31081f36fdca9862)) | [#349](https://github.com/dop251/goja/issues/349)        |
+| Classes                              | Yes ([0b5d210](https://github.com/dop251/goja/commit/0b5d2105245750c4ba3305bf31081f36fdca9862)) | [#349](https://github.com/dop251/goja/issues/349)  |
 | Enhanced Object Literals             |  |        |
-| Template Strings                     |                       |        |
+| Template Strings                     | Yes([ce3fee](https://github.com/dop251/goja/commit/ce3fee827ad0d07530d7cb4e5b91bb8ed89c4f88)) | [#260](https://github.com/dop251/goja/issues/260) |
 | Destructuring                        |                       |        |
 | Default + Rest + Spread              |                       |        |
 | Let + Const                          |                       |        |
@@ -26,6 +26,14 @@
 | Subclassable Built-ins               |                       |        |
 | Math + Number + String + Object APIs |                       |        |
 | Binary and Octal Literals            |                       |        |
-| Promises                             |                       |        |
+| Promises                             | Yes([662d3b](https://github.com/Gabri3l/goja/commit/662d3b8973e254a362eabdc2bc304f121fe0cdde)) | [#178](https://github.com/dop251/goja/issues/178) |
 | Reflect API                          |                       |        |
 | Tail Calls                           |                       |        |
+
+## ES2017 and above
+- https://github.com/dop251/goja/issues/384 (ES2022)
+- https://github.com/dop251/goja/issues/382 ([ES2020](https://2ality.com/2019/08/nullish-coalescing.html))
+- https://github.com/dop251/goja/issues/381 (ES2017)
+- https://github.com/dop251/goja/issues/350 (ES2020)
+
+
