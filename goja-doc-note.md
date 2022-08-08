@@ -7,12 +7,12 @@
 
 | Feature                              | Implemented? (Yes/No) | issue  |
 |--------------------------------------|-----------------------|--------|
-| Arrows and Lexical This              |                       | |
-| Classes                              | Yes ([0b5d210](https://github.com/dop251/goja/commit/0b5d2105245750c4ba3305bf31081f36fdca9862)) | [#349](https://github.com/dop251/goja/issues/349)  |
+| Arrows and Lexical This              | Yes([32956a3](https://github.com/dop251/goja/commit/32956a348b495409051055cc2e2ee8a6d43618c7)) |[#304](https://github.com/dop251/goja/issues/304)|
+| Classes                              | Yes([0b5d210](https://github.com/dop251/goja/commit/0b5d2105245750c4ba3305bf31081f36fdca9862)) | [#349](https://github.com/dop251/goja/issues/349)  |
 | Enhanced Object Literals             |  |        |
-| Template Strings                     | Yes([ce3fee](https://github.com/dop251/goja/commit/ce3fee827ad0d07530d7cb4e5b91bb8ed89c4f88)) | [#260](https://github.com/dop251/goja/issues/260) |
-| Destructuring                        |                       |        |
-| Default + Rest + Spread              |                       |        |
+| Template Strings                     | Yes([ce3fee8](https://github.com/dop251/goja/commit/ce3fee827ad0d07530d7cb4e5b91bb8ed89c4f88)) | [#260](https://github.com/dop251/goja/issues/260) |
+| Destructuring                        | Yes([a7a3a13](https://github.com/dop251/goja/commit/a7a3a1366b2e7b74058af3de88cc540748d31096))|[#280](https://github.com/dop251/goja/issues/280)|
+| Default + Rest + Spread              | Yes([a7a3a13](https://github.com/dop251/goja/commit/a7a3a1366b2e7b74058af3de88cc540748d31096))|[#301](https://github.com/dop251/goja/issues/301)|
 | Let + Const                          |                       |        |
 | Iterators + For..Of                  |                       |        |
 | Generators                           |                       |        |
@@ -26,7 +26,7 @@
 | Subclassable Built-ins               |                       |        |
 | Math + Number + String + Object APIs |                       |        |
 | Binary and Octal Literals            |                       |        |
-| Promises                             | Yes([662d3b](https://github.com/Gabri3l/goja/commit/662d3b8973e254a362eabdc2bc304f121fe0cdde)) | [#178](https://github.com/dop251/goja/issues/178) |
+| Promises                             | Yes([662d3b8](https://github.com/Gabri3l/goja/commit/662d3b8973e254a362eabdc2bc304f121fe0cdde)) | [#178](https://github.com/dop251/goja/issues/178) |
 | Reflect API                          |                       |        |
 | Tail Calls                           |                       |        |
 
