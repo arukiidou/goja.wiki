@@ -7,6 +7,47 @@
 
 https://github.com/dop251/goja/blame/1444e6b94559325e4baf6c55e4f3c26384fb890f/ast/node.go
 
+# featuresBlackList 
+
+https://github.com/dop251/goja/blob/master/tc39_test.go#L259
+
+```
+		"async-iteration",
+		"Symbol.asyncIterator",
+		"async-functions",
+		"BigInt",
+		"generators",
+		"String.prototype.replaceAll",
+		"resizable-arraybuffer",
+		"array-find-from-last",
+		"regexp-named-groups",
+		"regexp-dotall",
+		"regexp-unicode-property-escapes",
+		"regexp-match-indices",
+		"legacy-regexp",
+		"tail-call-optimization",
+		"Temporal",
+		"import-assertions",
+		"dynamic-import",
+		"logical-assignment-operators",
+		"import.meta",
+		"Atomics",
+		"Atomics.waitAsync",
+		"FinalizationRegistry",
+		"WeakRef",
+		"numeric-separator-literal",
+		"Object.fromEntries",
+		"Object.hasOwn",
+		"__getter__",
+		"__setter__",
+		"ShadowRealm",
+		"SharedArrayBuffer",
+		"error-cause",
+		"decorators",
+		"regexp-v-flag",
+		"hashbang",
+```
+
 ## ES6(ES2016)features
 
 | Feature                              | Implemented? (Yes/No) | issue  |
@@ -19,15 +60,15 @@ https://github.com/dop251/goja/blame/1444e6b94559325e4baf6c55e4f3c26384fb890f/as
 | Default + Rest + Spread              | Yes([a7a3a13](https://github.com/dop251/goja/commit/a7a3a1366b2e7b74058af3de88cc540748d31096))|[#301](https://github.com/dop251/goja/issues/301)|
 | Let + Const                          | Yes([f3cfc97](https://github.com/dop251/goja/commit/f3cfc97811c0b4d8337902c3e42fb2371ba1d524)) |[#179](https://github.com/dop251/goja/issues/179)|
 | Iterators + For..Of                  | Yes([9f519f4](https://github.com/dop251/goja/commit/9f519f4c9bf183ad17ff8f46c7050ccbb60b64e2)) |[#177](https://github.com/dop251/goja/issues/177)|
-| Generators                           |                       |        |
+| Generators                           | No                    |        |
 | Comprehensions                       |                       |        |
-| Unicode                              |                       |        |
+| Unicode                              | * Some Issues         |        |
 | Modules                              | No|[#348](https://github.com/dop251/goja/issues/348)|
 | Module Loaders                       | No|[#348](https://github.com/dop251/goja/issues/348)|
 | Map + Set + WeakMap + WeakSet        | Yes()|[#174](https://github.com/dop251/goja/issues/174)|
 | Proxies                              | Yes()|[#175](https://github.com/dop251/goja/issues/175)|
 | Symbols                              | Yes()|[#173](https://github.com/dop251/goja/issues/173)|
-| Subclassable Built-ins               |                       |        |
+| Subclassable Built-ins               | Yes()                  |        |
 | Math + Number + String + Object APIs |                       |        |
 | Binary and Octal Literals            |                       |        |
 | Promises                             | Yes([662d3b8](https://github.com/Gabri3l/goja/commit/662d3b8973e254a362eabdc2bc304f121fe0cdde)) | [#178](https://github.com/dop251/goja/issues/178) |
